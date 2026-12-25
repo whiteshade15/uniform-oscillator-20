@@ -1,6 +1,6 @@
 # 20-state uniform-stationary counterexample
 
-Author: whiteshade15 (with Claude, an AI system by Anthropic). Preprint, not peer reviewed.
+Author: Cyrus White (whiteshade15) (with Claude, an AI system by Anthropic). Preprint, not peer reviewed.
 
 - `note.pdf`, `note.md`: the note.
 - `rates20.json`, `rates21.json`: exact rates. `[i, j, "p/q"]` is the rate from state i to state j. `hint` is only an approximate eigenvalue used as a starting point.
@@ -13,7 +13,7 @@ SHA-256 sums are in `SHA256SUMS`.
 
 ## Limits
 
-Minimality is not claimed: searches at 19 and 18 states failed, which proves nothing. No independent expert has reviewed the result. The search, the programs and the text were produced by Claude under the direction of whiteshade15.
+Minimality is not claimed: searches at 19 and 18 states failed, which proves nothing. No independent expert has reviewed the result. The search, the programs and the text were produced by Claude under the direction of Cyrus White (whiteshade15).
 
 ## License
 

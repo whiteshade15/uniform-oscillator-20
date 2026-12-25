@@ -1,6 +1,6 @@
 # A 20-state uniform-stationary counterexample to the spectral dissipation–coherence bound
 
-**whiteshade15**, December 2026. *Preprint, not peer reviewed.*
+**Cyrus White (whiteshade15)**, December 2026. *Preprint, not peer reviewed.*
 
 **Abstract.** For a finite Markov jump process whose slowest relaxation mode is a complex pair −γ ± iω with ω ≥ γ, the conjectured spectral dissipation–coherence bound reads R = σγ/ω² ≥ 1, where σ is the stationary entropy-production rate. Newton [1] gave a counterexample with an exactly uniform stationary distribution on 32 states. We give one on 20 states, with rational rates and R ≤ 0.989698423538. A 21-state example has R ≤ 0.975025159485. Both are certified in exact arithmetic by two programs that use different methods. Combined with the lower bound proved in [1], the minimum size N_min of a uniform-stationary counterexample satisfies 5 ≤ N_min ≤ 20.
 
@@ -58,7 +58,7 @@ The two-ring family of [1] uses equal rates along each ring, rings of equal leng
 
 ## Use of AI
 
-The search, both verification programs and this text were produced by Claude, an AI system by Anthropic, under the direction of whiteshade15. The two programs use different algorithms but have the same AI author. No independent human expert has reviewed them.
+The search, both verification programs and this text were produced by Claude, an AI system by Anthropic, under the direction of Cyrus White (whiteshade15). The two programs use different algorithms but have the same AI author. No independent human expert has reviewed them.
 
 ## References
 
